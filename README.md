@@ -1,2 +1,3 @@
-# advanced-booking-system-zlx1
-Advanced Booking System Zlx1
+# Advanced Booking System Zlx1
+
+Automated issue comment bot repository.
